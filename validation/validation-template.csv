@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence,
+T01,Normal input,1,1,PASS,simulation_16_cases.png,
+T02,Missing or empty input,Reject empty input,Rejected empty input,PASS,validation_tests.png,
+T03,Constraint violation,"	Reject value 2","	Rejected value 2",PASS,validation_tests.png,
